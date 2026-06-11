@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #323437;
+  --color-main: #e2b714;
+  --color-caret: #e2b714;
+  --color-sub: #646669;
+  --color-sub-alt: #2c2e31;
+  --color-text: #d1d0c5;
+  --color-error: #ca4754;
+  --color-error-extra: #7e2a33;
+  --color-colorful-error: #ca4754;
+  --color-colorful-error-extra: #7e2a33;
+  
+  /* shadcn/ui css variables mapped to monkeytype default theme */
+  --color-primary: var(--color-main);
+  --color-primary-foreground: var(--color-background);
+  --color-secondary: var(--color-sub-alt);
+  --color-secondary-foreground: var(--color-text);
+  --color-muted: var(--color-sub-alt);
+  --color-muted-foreground: var(--color-sub);
+  --color-accent: var(--color-sub-alt);
+  --color-accent-foreground: var(--color-main);
+  --color-destructive: var(--color-error);
+  --color-destructive-foreground: #ffffff;
+  --color-border: var(--color-sub-alt);
+  --color-input: var(--color-sub-alt);
+  --color-ring: var(--color-main);
+  
+  --radius-lg: 0.5rem;
+  --radius-md: calc(var(--radius-lg) - 2px);
+  --radius-sm: calc(var(--radius-lg) - 4px);
+}
+
+@layer base {
+  :root {
+    --background: 220 5% 20%;
+    --foreground: 48 10% 80%;
+    --card: 220 5% 18%;
+    --card-foreground: 48 10% 80%;
+    --popover: 220 5% 18%;
+    --popover-foreground: 48 10% 80%;
+    --primary: 47 84% 48%;
+    --primary-foreground: 220 5% 20%;
+    --secondary: 220 5% 18%;
+    --secondary-foreground: 48 10% 80%;
+    --muted: 220 5% 18%;
+    --muted-foreground: 220 2% 40%;
+    --accent: 220 5% 18%;
+    --accent-foreground: 47 84% 48%;
+    --destructive: 354 58% 54%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 5% 18%;
+    --input: 220 5% 18%;
+    --ring: 47 84% 48%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: 'Lexend Deca', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
